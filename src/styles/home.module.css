@@ -1,0 +1,141 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #1F2937;
+}
+
+.header{
+    width: 100%;
+    height: 70px;
+    background-color: #F1DABF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.header img{
+    width: 50px;
+    height: auto;
+    border-radius: 40px;
+}
+.headerLogo{
+    margin-left: 20px;
+}
+
+.headerMenu{
+    color: #1F2937;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    list-style: none;
+    font-size: 17px;
+    font-family: biryani, arial;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+.headerMenu li:hover{
+    color: hsl(0, 1%, 45%);
+    transition: .3s ease-in-out;
+
+}
+
+.contactButton{
+    margin-right: 20px;
+    border: none;
+}
+
+.contactButton button{
+    font-family: inder,arial;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    color: white;
+    background-color: #2C3E50;
+}
+
+.contactButton button:hover{
+    background-color: hsl(0, 1%, 45%);;
+    transition: .3s ease-in;
+}
+
+.heroSection{
+    width: 100%;
+    height: 100vh;
+    background-color: #FAF7F2;
+    display: flex;
+}
+
+.rightCon{
+    width: 50%;
+    align-content: top;
+    padding-left: 60px;
+    padding-top: 100px;
+}
+
+.rightCon h1{
+    font-size: 60px;
+    font-family: biryani;
+}
+
+.rightCon p{
+    color: #6B7280;
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 40px;
+    letter-spacing: 1.1px;
+    font-family: raleway;
+}
+
+.rightCon button{
+    font-family: inder;
+}
+
+.leftCon{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.leftCon img{
+    width: 100%;
+    max-width:90%;
+}
+
+.JoemarColor{
+    color: #C97C5D;
+    font-family: raleway;
+}
+
+.callNow, .viewProj{
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 3px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.callNow{
+    background-color: #2C3E50;
+    color: whitesmoke;
+}
+
+.callNow:hover{
+     background-color: #3f5469;
+}
+
+
+.viewProj{
+    background-color: #F1DABF;
+    color: #1F2937;
+}
+.viewProj:hover{
+    background-color: #d0bba4;
+}

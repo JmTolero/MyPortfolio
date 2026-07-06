@@ -1,0 +1,8 @@
+Option 1 – Elegant & Professional (Recommended)
+
+Primary: 		#F1DABF (Warm Beige)    font style
+Background:	    #FAF7F2                 h - biryani
+Text: 		    #1F2937 (Dark Slate)    p - raleway
+Secondary:  	#6B7280 (Gray)          button - inder
+Accent:        	#C97C5D (Terracotta)
+Buttons:      	#2C3E50
